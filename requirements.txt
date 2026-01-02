@@ -1,0 +1,20 @@
+# Virus & Malware Detection System - Requirements
+
+# Core dependencies (optional but recommended)
+yara-python>=4.3.0      # YARA rule scanning for advanced threat detection
+pywin32>=305            # Windows API for USB monitoring
+
+# Note: The scanner works without these dependencies but with reduced functionality
+# - Without yara-python: YARA rules won't be applied
+# - Without pywin32: USB auto-detection may be limited
+
+# Installation instructions:
+# pip install -r requirements.txt
+#
+# If yara-python fails to install on Windows:
+# 1. Install Visual C++ Build Tools
+# 2. Or download pre-built wheel from: https://github.com/VirusTotal/yara-python/releases
+#
+# For pywin32 issues:
+# pip install pywin32
+# python -m pywin32_postinstall -install
