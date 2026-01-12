@@ -1,4 +1,4 @@
-# 🛡️ Virus & Malware Detection System
+# 🛡️ USB Virus & Malware Detection System
 
 A comprehensive Windows security scanner that detects viruses, malware, and other threats on your system. Features real-time USB monitoring, file/folder scanning, **Android APK & iOS IPA analysis**, and detailed threat reports.
 
